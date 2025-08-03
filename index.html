@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200;400;500;600;700;800;1,200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Young+Serif&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Young+Serif&display=swap"
+      rel="stylesheet"
+    /> -->
+
+    <link href="style.css" rel="stylesheet" />
+    <link href="queries.css" rel="stylesheet" />
+
+    <script defer src="script.js"></script>
+
+    <title>Frontend Mentor | Calculator app</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  </head>
+  <body>
+    <div class="container">
+      <div class="top-bar">
+        <span class="calc">calc</span>
+        <div class="theme-switch">
+          <span class="theme">Theme</span>
+          <div class="toggle-wrapper">
+            <div class="theme-numbers">
+              <span>1</span>
+              <span>2</span>
+              <span>3</span>
+            </div>
+
+            <div class="toggle">
+              <input type="radio" name="theme" id="theme-1" checked />
+
+              <input type="radio" name="theme" id="theme-2" />
+
+              <input type="radio" name="theme" id="theme-3" />
+
+              <div class="slider"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <input type="text" id="calc-box" autocomplete="off" />
+      <div class="keys-grid">
+        <button class="keys key">7</button>
+        <button class="keys key">8</button>
+        <button class="keys key">9</button>
+        <button class="key-del del">del</button>
+        <button class="keys key">4</button>
+        <button class="keys key">5</button>
+        <button class="keys key">6</button>
+        <button class="keys key">+</button>
+        <button class="keys key">1</button>
+        <button class="keys key">2</button>
+        <button class="keys key">3</button>
+        <button class="keys key">-</button>
+        <button class="keys key">.</button>
+        <button class="keys key">0</button>
+        <button class="keys key">/</button>
+        <button class="keys key">x</button>
+        <button class="key-reset reset">reset</button>
+        <button class="key-equal equal">=</button>
+      </div>
+    </div>
+  </body>
+</html>
